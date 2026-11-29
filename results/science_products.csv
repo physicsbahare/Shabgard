@@ -19028,8 +19028,15 @@ query_obsid,obsid,filename,data_uri,product_type,subgroup,size_bytes,rights
 400713730,395724888,jw07814003024_02201_00002_nrcb1_i2d.fits,mast:JWST/product/jw07814003024_02201_00002_nrcb1_i2d.fits,SCIENCE,I2D,118483200,PUBLIC
 400713730,395724888,jw07814003024_02201_00002_nrcb1_rate.fits,mast:JWST/product/jw07814003024_02201_00002_nrcb1_rate.fits,SCIENCE,RATE,83972160,PUBLIC
 400713730,400713730,jw07814-o003_t003_nircam_clear-f140m_i2d.fits,mast:JWST/product/jw07814-o003_t003_nircam_clear-f140m_i2d.fits,SCIENCE,I2D,46331412480,PUBLIC
-455585244,455585244,ifq8lvvrq_flt.fits,mast:HST/product/ifq8lvvrq_flt.fits,SCIENCE,FLT,16557120,PUBLIC
-455585246,455585246,ifq8lvvuq_flt.fits,mast:HST/product/ifq8lvvuq_flt.fits,SCIENCE,FLT,16557120,PUBLIC
+455589639,455585244,ifq8lvvrq_flt.fits,mast:HST/product/ifq8lvvrq_flt.fits,SCIENCE,FLT,16557120,PUBLIC
+455589639,455585246,ifq8lvvuq_flt.fits,mast:HST/product/ifq8lvvuq_flt.fits,SCIENCE,FLT,16557120,PUBLIC
+455589639,455589639,ifq8lv030_drz.fits,mast:HST/product/ifq8lv030_drz.fits,SCIENCE,DRZ,13536000,PUBLIC
+455590794,455586927,ifq8lvvxq_flc.fits,mast:HST/product/ifq8lvvxq_flc.fits,SCIENCE,FLC,168324480,PUBLIC
+455590794,455586927,ifq8lvvxq_flt.fits,mast:HST/product/ifq8lvvxq_flt.fits,SCIENCE,FLT,168324480,PUBLIC
+455590794,455586928,ifq8lvw2q_flc.fits,mast:HST/product/ifq8lvw2q_flc.fits,SCIENCE,FLC,168324480,PUBLIC
+455590794,455586928,ifq8lvw2q_flt.fits,mast:HST/product/ifq8lvw2q_flt.fits,SCIENCE,FLT,168324480,PUBLIC
+455590794,455590794,ifq8lv040_drc.fits,mast:HST/product/ifq8lv040_drc.fits,SCIENCE,DRC,230215680,PUBLIC
+455590794,455590794,ifq8lv040_drz.fits,mast:HST/product/ifq8lv040_drz.fits,SCIENCE,DRZ,230212800,PUBLIC
 67022639,67022455,iehn8rcfq_flt.fits,mast:HST/product/iehn8rcfq_flt.fits,SCIENCE,FLT,16519680,PUBLIC
 67022639,67022463,iehn8rceq_flt.fits,mast:HST/product/iehn8rceq_flt.fits,SCIENCE,FLT,16519680,PUBLIC
 67022639,67022466,iehn8rc8q_flt.fits,mast:HST/product/iehn8rc8q_flt.fits,SCIENCE,FLT,16519680,PUBLIC

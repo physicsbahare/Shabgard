@@ -1,17 +1,17 @@
 # Shabgard: MAST observation census
 
-MAST query: 2026-11-29T08:40:47+00:00 (UTC), radius 4.0 arcmin
+MAST query: 2026-11-29T17:44:39+00:00 (UTC), radius 4.0 arcmin
 Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_published_Salmasi_et_al_2026_paper_section_2_2**)
 
 > **Important:** These are archive-level footprint candidates, NOT verified
 > target detections or independent high-precision astrometric epochs.
 > The single-image detector WCS, gaps, SNR and target centroid remain to be checked.
 
-- Total raw nearby archive observation records: **7321**
-- JWST/HST/HLA observation records: **5136**
+- Total raw nearby archive observation records: **7335**
+- JWST/HST/HLA observation records: **5150**
 - Explicit archive-footprint candidate records: **139**
 - Explicit archive footprint hits: **139**
-- Date × mission × instrument × filter × program groups: **86**
+- Date × mission × instrument × filter × program groups: **87**
 - Science FITS products indexed: **0**
 - Product metadata retrieval: **deferred** (slow; run separately)
 
@@ -20,7 +20,8 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 - HST / ACS: 12 candidate observation records
 - HST / ACS/WFC: 39 candidate observation records
 - HST / STIS/CCD: 10 candidate observation records
-- HST / WFC3/IR: 22 candidate observation records
+- HST / WFC3/IR: 21 candidate observation records
+- HST / WFC3/UVIS: 1 candidate observation records
 - HST / WFPC2: 1 candidate observation records
 - HST / WFPC2/PC: 15 candidate observation records
 - JWST / MIRI/IMAGE: 9 candidate observation records
@@ -118,7 +119,8 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 | 2026-05-18 | JWST | NIRCAM/IMAGE | F300M | 7814 | 1 |
 | 2026-05-18 | JWST | NIRCAM/IMAGE | F360M | 7814 | 1 |
 | 2026-05-18 | JWST | NIRCAM/IMAGE | F460M | 7814 | 1 |
-| 2026-11-29 | HST | WFC3/IR | F098M | 17998 | 2 |
+| 2026-11-29 | HST | WFC3/IR | F098M | 17998 | 1 |
+| 2026-11-29 | HST | WFC3/UVIS | F275W | 17998 | 1 |
 | unknown_date | JWST | NIRSPEC/MSA | CLEAR;PRISM | 11371 | 3 |
 
 ## Caveats and next checks

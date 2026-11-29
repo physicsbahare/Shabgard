@@ -1,5 +1,5 @@
 {
-  "query_started_utc": "2026-11-29T08:40:47+00:00",
+  "query_started_utc": "2026-11-29T17:44:39+00:00",
   "ra_deg": 150.0634341,
   "dec_deg": 2.3552216,
   "coordinate_status": "verified_against_published_Salmasi_et_al_2026_paper_section_2_2",
@@ -7,12 +7,12 @@
   "source": "MAST / astroquery.mast",
   "ok": true,
   "product_query_complete": false,
-  "query_completed_utc": "2026-11-29T08:41:04+00:00",
-  "raw_observation_count": 7321,
-  "scoped_observation_count": 5136,
+  "query_completed_utc": "2026-11-29T17:45:20+00:00",
+  "raw_observation_count": 7335,
+  "scoped_observation_count": 5150,
   "candidate_footprint_records": 139,
   "archive_footprint_hits": 139,
-  "candidate_epoch_groups": 86,
+  "candidate_epoch_groups": 87,
   "science_product_files": 0,
   "product_query_deferred": true,
   "product_query_errors": []
