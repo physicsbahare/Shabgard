@@ -19028,6 +19028,8 @@ query_obsid,obsid,filename,data_uri,product_type,subgroup,size_bytes,rights
 400713730,395724888,jw07814003024_02201_00002_nrcb1_i2d.fits,mast:JWST/product/jw07814003024_02201_00002_nrcb1_i2d.fits,SCIENCE,I2D,118483200,PUBLIC
 400713730,395724888,jw07814003024_02201_00002_nrcb1_rate.fits,mast:JWST/product/jw07814003024_02201_00002_nrcb1_rate.fits,SCIENCE,RATE,83972160,PUBLIC
 400713730,400713730,jw07814-o003_t003_nircam_clear-f140m_i2d.fits,mast:JWST/product/jw07814-o003_t003_nircam_clear-f140m_i2d.fits,SCIENCE,I2D,46331412480,PUBLIC
+455585244,455585244,ifq8lvvrq_flt.fits,mast:HST/product/ifq8lvvrq_flt.fits,SCIENCE,FLT,16557120,PUBLIC
+455585246,455585246,ifq8lvvuq_flt.fits,mast:HST/product/ifq8lvvuq_flt.fits,SCIENCE,FLT,16557120,PUBLIC
 67022639,67022455,iehn8rcfq_flt.fits,mast:HST/product/iehn8rcfq_flt.fits,SCIENCE,FLT,16519680,PUBLIC
 67022639,67022463,iehn8rceq_flt.fits,mast:HST/product/iehn8rceq_flt.fits,SCIENCE,FLT,16519680,PUBLIC
 67022639,67022466,iehn8rc8q_flt.fits,mast:HST/product/iehn8rc8q_flt.fits,SCIENCE,FLT,16519680,PUBLIC

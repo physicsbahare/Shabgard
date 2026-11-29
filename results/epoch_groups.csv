@@ -83,4 +83,5 @@ date_utc,mission,instrument,filter,proposal,observation_records,archive_footprin
 2026-05-18,JWST,NIRCAM/IMAGE,F300M,7814,1,1,0,jw07814-o003_t003_nircam_clear-f300m,CANDIDATE only: no detector/pixel or SNR validation
 2026-05-18,JWST,NIRCAM/IMAGE,F360M,7814,1,1,0,jw07814-o003_t003_nircam_clear-f360m,CANDIDATE only: no detector/pixel or SNR validation
 2026-05-18,JWST,NIRCAM/IMAGE,F460M,7814,1,1,0,jw07814-o003_t003_nircam_clear-f460m,CANDIDATE only: no detector/pixel or SNR validation
+2026-11-29,HST,WFC3/IR,F098M,17998,2,2,0,ifq8lvvrq;ifq8lvvuq,CANDIDATE only: no detector/pixel or SNR validation
 unknown_date,JWST,NIRSPEC/MSA,CLEAR;PRISM,11371,3,3,0,jw11371001011_xx102_00001_nirspec;jw11371001011_xx103_00002_nirspec;jw11371001011_xx104_00003_nirspec,CANDIDATE only: no detector/pixel or SNR validation
