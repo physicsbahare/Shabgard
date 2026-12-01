@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30T21:20:08.724045+00:00",
+  "updated_utc": "2026-12-01T10:48:32.910054+00:00",
   "source": "MAST product metadata",
   "total_candidate_obsids": 145,
   "completed_obsids": [
@@ -156,13 +156,6 @@
   "science_product_files": 19167,
   "detector_coverage_verified": false,
   "source_detected": false,
-  "processed_this_run": [
-    "455606672",
-    "455606674",
-    "455606673",
-    "455606675",
-    "455606684",
-    "455606686"
-  ],
+  "processed_this_run": [],
   "priority": "JWST 7814 NIRCam, JWST MIRI, other JWST NIRCam, HST WFC3/IR, other"
 }
