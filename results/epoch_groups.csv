@@ -39,6 +39,7 @@ date_utc,mission,instrument,filter,proposal,observation_records,archive_footprin
 2012-01-26,HST,WFC3/IR,F125W,12440,2,2,0,hst_12440_74_wfc3_ir_f125w_iboa74;iboa74030,CANDIDATE only: no detector/pixel or SNR validation
 2012-01-26,HST,WFC3/IR,F160W,12440,3,3,0,hst_12440_74_wfc3_ir_f160w_iboa74;iboa74bsq;iboa74bwq,CANDIDATE only: no detector/pixel or SNR validation
 2012-01-26,HST,WFC3/IR,detection,12440,1,1,0,hst_12440_74_wfc3_ir_total_iboa74,CANDIDATE only: no detector/pixel or SNR validation
+2012-01-26,HST,WFC3/UVIS,F350LP,12693,1,1,0,ibwfb0010,CANDIDATE only: no detector/pixel or SNR validation
 2021-11-27,HST,WFC3/IR,G141,16443,1,1,0,iehn8r010,CANDIDATE only: no detector/pixel or SNR validation
 2022-12-26,JWST,MIRI/IMAGE,F1800W,1837,1,1,0,jw01837-o004_t004_miri_f1800w,CANDIDATE only: no detector/pixel or SNR validation
 2022-12-26,JWST,MIRI/IMAGE,F770W,1837,1,1,0,jw01837-o004_t004_miri_f770w,CANDIDATE only: no detector/pixel or SNR validation

@@ -1,17 +1,17 @@
 # Shabgard: MAST observation census
 
-MAST query: 2026-12-04T07:50:25+00:00 (UTC), radius 4.0 arcmin
+MAST query: 2026-12-04T16:55:38+00:00 (UTC), radius 4.0 arcmin
 Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_published_Salmasi_et_al_2026_paper_section_2_2**)
 
 > **Important:** These are archive-level footprint candidates, NOT verified
 > target detections or independent high-precision astrometric epochs.
 > The single-image detector WCS, gaps, SNR and target centroid remain to be checked.
 
-- Total raw nearby archive observation records: **7372**
-- JWST/HST/HLA observation records: **5187**
-- Explicit archive-footprint candidate records: **145**
-- Explicit archive footprint hits: **145**
-- Date × mission × instrument × filter × program groups: **89**
+- Total raw nearby archive observation records: **7374**
+- JWST/HST/HLA observation records: **5189**
+- Explicit archive-footprint candidate records: **146**
+- Explicit archive footprint hits: **146**
+- Date × mission × instrument × filter × program groups: **90**
 - Science FITS products indexed: **0**
 - Product metadata retrieval: **deferred** (slow; run separately)
 
@@ -21,7 +21,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 - HST / ACS/WFC: 39 candidate observation records
 - HST / STIS/CCD: 10 candidate observation records
 - HST / WFC3/IR: 23 candidate observation records
-- HST / WFC3/UVIS: 5 candidate observation records
+- HST / WFC3/UVIS: 6 candidate observation records
 - HST / WFPC2: 1 candidate observation records
 - HST / WFPC2/PC: 15 candidate observation records
 - JWST / MIRI/IMAGE: 9 candidate observation records
@@ -75,6 +75,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 | 2012-01-26 | HST | WFC3/IR | F125W | 12440 | 2 |
 | 2012-01-26 | HST | WFC3/IR | F160W | 12440 | 3 |
 | 2012-01-26 | HST | WFC3/IR | detection | 12440 | 1 |
+| 2012-01-26 | HST | WFC3/UVIS | F350LP | 12693 | 1 |
 | 2021-11-27 | HST | WFC3/IR | G141 | 16443 | 1 |
 | 2022-12-26 | JWST | MIRI/IMAGE | F1800W | 1837 | 1 |
 | 2022-12-26 | JWST | MIRI/IMAGE | F770W | 1837 | 1 |
