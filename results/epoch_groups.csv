@@ -88,6 +88,6 @@ date_utc,mission,instrument,filter,proposal,observation_records,archive_footprin
 2026-11-29,HST,WFC3/IR,detection,17998,1,1,0,hst_17998_lv_wfc3_ir_total_ifq8lv,CANDIDATE only: no detector/pixel or SNR validation
 2026-11-29,HST,WFC3/UVIS,F275W,17998,3,3,0,hst_17998_lv_wfc3_uvis_f275w_ifq8lv;hst_17998_lw_wfc3_uvis_f275w_ifq8lw;ifq8lv040,CANDIDATE only: no detector/pixel or SNR validation
 2026-11-29,HST,WFC3/UVIS,detection,17998,2,2,0,hst_17998_lv_wfc3_uvis_total_ifq8lv;hst_17998_lw_wfc3_uvis_total_ifq8lw,CANDIDATE only: no detector/pixel or SNR validation
-2026-12-05,HST,WFC3/UVIS,F275W,17998,2,2,0,hst_17998_ml_wfc3_uvis_f275w_ifq8ml;ifq8mlk1q,CANDIDATE only: no detector/pixel or SNR validation
+2026-12-05,HST,WFC3/UVIS,F275W,17998,1,1,0,hst_17998_ml_wfc3_uvis_f275w_ifq8ml,CANDIDATE only: no detector/pixel or SNR validation
 2026-12-05,HST,WFC3/UVIS,detection,17998,1,1,0,hst_17998_ml_wfc3_uvis_total_ifq8ml,CANDIDATE only: no detector/pixel or SNR validation
 unknown_date,JWST,NIRSPEC/MSA,CLEAR;PRISM,11371,3,3,0,jw11371001011_xx102_00001_nirspec;jw11371001011_xx103_00002_nirspec;jw11371001011_xx104_00003_nirspec,CANDIDATE only: no detector/pixel or SNR validation

@@ -1,6 +1,6 @@
 # Shabgard: MAST observation census
 
-MAST query: 2026-12-08T04:17:13+00:00 (UTC), radius 4.0 arcmin
+MAST query: 2026-12-08T16:35:55+00:00 (UTC), radius 4.0 arcmin
 Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_published_Salmasi_et_al_2026_paper_section_2_2**)
 
 > **Important:** These are archive-level footprint candidates, NOT verified
@@ -9,8 +9,8 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 
 - Total raw nearby archive observation records: **7426**
 - JWST/HST/HLA observation records: **5241**
-- Explicit archive-footprint candidate records: **149**
-- Explicit archive footprint hits: **149**
+- Explicit archive-footprint candidate records: **148**
+- Explicit archive footprint hits: **148**
 - Date × mission × instrument × filter × program groups: **92**
 - Science FITS products indexed: **0**
 - Product metadata retrieval: **deferred** (slow; run separately)
@@ -21,7 +21,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 - HST / ACS/WFC: 39 candidate observation records
 - HST / STIS/CCD: 10 candidate observation records
 - HST / WFC3/IR: 23 candidate observation records
-- HST / WFC3/UVIS: 9 candidate observation records
+- HST / WFC3/UVIS: 8 candidate observation records
 - HST / WFPC2: 1 candidate observation records
 - HST / WFPC2/PC: 15 candidate observation records
 - JWST / MIRI/IMAGE: 9 candidate observation records
@@ -124,7 +124,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 | 2026-11-29 | HST | WFC3/IR | detection | 17998 | 1 |
 | 2026-11-29 | HST | WFC3/UVIS | F275W | 17998 | 3 |
 | 2026-11-29 | HST | WFC3/UVIS | detection | 17998 | 2 |
-| 2026-12-05 | HST | WFC3/UVIS | F275W | 17998 | 2 |
+| 2026-12-05 | HST | WFC3/UVIS | F275W | 17998 | 1 |
 | 2026-12-05 | HST | WFC3/UVIS | detection | 17998 | 1 |
 | unknown_date | JWST | NIRSPEC/MSA | CLEAR;PRISM | 11371 | 3 |
 
