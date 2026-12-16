@@ -33,7 +33,7 @@ date_utc,mission,instrument,filter,proposal,observation_records,archive_footprin
 2011-12-10,HST,WFC3/IR,F125W,12440,2,2,0,hst_12440_30_wfc3_ir_f125w_iboa30;iboa30030,CANDIDATE only: no detector/pixel or SNR validation
 2011-12-10,HST,WFC3/IR,F160W,12440,2,2,0,hst_12440_30_wfc3_ir_f160w_iboa30;iboa30040,CANDIDATE only: no detector/pixel or SNR validation
 2011-12-10,HST,WFC3/IR,detection,12440,1,1,0,hst_12440_30_wfc3_ir_total_iboa30,CANDIDATE only: no detector/pixel or SNR validation
-2012-01-24,HST,ACS/WFC,F606W,12440,2,2,0,hst_12440_86_acs_wfc_f606w_jboa86;jboa86010,CANDIDATE only: no detector/pixel or SNR validation
+2012-01-24,HST,ACS/WFC,F606W,12440,1,1,0,hst_12440_86_acs_wfc_f606w_jboa86,CANDIDATE only: no detector/pixel or SNR validation
 2012-01-24,HST,ACS/WFC,F814W,12440,2,2,0,hst_12440_86_acs_wfc_f814w_jboa86;jboa86020,CANDIDATE only: no detector/pixel or SNR validation
 2012-01-24,HST,ACS/WFC,detection,12440,1,1,0,hst_12440_86_acs_wfc_total_jboa86,CANDIDATE only: no detector/pixel or SNR validation
 2012-01-26,HST,WFC3/IR,F125W,12440,2,2,0,hst_12440_74_wfc3_ir_f125w_iboa74;iboa74030,CANDIDATE only: no detector/pixel or SNR validation
