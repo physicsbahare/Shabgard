@@ -1,19 +1,11 @@
 {
-  "query_started_utc": "2026-12-17T07:10:32+00:00",
+  "query_started_utc": "2026-12-17T14:16:57+00:00",
   "ra_deg": 150.0634341,
   "dec_deg": 2.3552216,
   "coordinate_status": "verified_against_published_Salmasi_et_al_2026_paper_section_2_2",
   "radius_arcmin": 4.0,
   "source": "MAST / astroquery.mast",
-  "ok": true,
+  "ok": false,
   "product_query_complete": false,
-  "query_completed_utc": "2026-12-17T07:11:26+00:00",
-  "raw_observation_count": 7431,
-  "scoped_observation_count": 5246,
-  "candidate_footprint_records": 146,
-  "archive_footprint_hits": 146,
-  "candidate_epoch_groups": 92,
-  "science_product_files": 0,
-  "product_query_deferred": true,
-  "product_query_errors": []
+  "error": "RuntimeError: MAST observation query failed: Request failed.  If this problem persists, please notify archive[at]stsci.edu.'"
 }
