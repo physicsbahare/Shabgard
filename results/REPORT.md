@@ -1,16 +1,16 @@
 # Shabgard: MAST observation census
 
-MAST query: 2026-12-18T11:12:45+00:00 (UTC), radius 4.0 arcmin
+MAST query: 2026-12-18T16:45:51+00:00 (UTC), radius 4.0 arcmin
 Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_published_Salmasi_et_al_2026_paper_section_2_2**)
 
 > **Important:** These are archive-level footprint candidates, NOT verified
 > target detections or independent high-precision astrometric epochs.
 > The single-image detector WCS, gaps, SNR and target centroid remain to be checked.
 
-- Total raw nearby archive observation records: **7429**
-- JWST/HST/HLA observation records: **5244**
-- Explicit archive-footprint candidate records: **146**
-- Explicit archive footprint hits: **146**
+- Total raw nearby archive observation records: **7426**
+- JWST/HST/HLA observation records: **5241**
+- Explicit archive-footprint candidate records: **145**
+- Explicit archive footprint hits: **145**
 - Date × mission × instrument × filter × program groups: **92**
 - Science FITS products indexed: **0**
 - Product metadata retrieval: **deferred** (slow; run separately)
@@ -18,7 +18,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 ## Mission/instrument breakdown
 
 - HST / ACS: 12 candidate observation records
-- HST / ACS/WFC: 37 candidate observation records
+- HST / ACS/WFC: 36 candidate observation records
 - HST / STIS/CCD: 10 candidate observation records
 - HST / WFC3/IR: 23 candidate observation records
 - HST / WFC3/UVIS: 8 candidate observation records
@@ -70,7 +70,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 | 2011-12-10 | HST | WFC3/IR | F160W | 12440 | 2 |
 | 2011-12-10 | HST | WFC3/IR | detection | 12440 | 1 |
 | 2012-01-24 | HST | ACS/WFC | F606W | 12440 | 1 |
-| 2012-01-24 | HST | ACS/WFC | F814W | 12440 | 2 |
+| 2012-01-24 | HST | ACS/WFC | F814W | 12440 | 1 |
 | 2012-01-24 | HST | ACS/WFC | detection | 12440 | 1 |
 | 2012-01-26 | HST | WFC3/IR | F125W | 12440 | 2 |
 | 2012-01-26 | HST | WFC3/IR | F160W | 12440 | 3 |
