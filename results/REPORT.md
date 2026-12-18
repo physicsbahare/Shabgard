@@ -1,14 +1,14 @@
 # Shabgard: MAST observation census
 
-MAST query: 2026-12-17T23:34:35+00:00 (UTC), radius 4.0 arcmin
+MAST query: 2026-12-18T05:09:09+00:00 (UTC), radius 4.0 arcmin
 Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_published_Salmasi_et_al_2026_paper_section_2_2**)
 
 > **Important:** These are archive-level footprint candidates, NOT verified
 > target detections or independent high-precision astrometric epochs.
 > The single-image detector WCS, gaps, SNR and target centroid remain to be checked.
 
-- Total raw nearby archive observation records: **7431**
-- JWST/HST/HLA observation records: **5246**
+- Total raw nearby archive observation records: **7429**
+- JWST/HST/HLA observation records: **5244**
 - Explicit archive-footprint candidate records: **146**
 - Explicit archive footprint hits: **146**
 - Date × mission × instrument × filter × program groups: **92**
