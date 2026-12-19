@@ -16,7 +16,7 @@ date_utc,mission,instrument,filter,proposal,observation_records,archive_footprin
 2010-11-03,HST,WFC3/IR,G141,12328,5,5,0,hst_12328_55_wfc3_ir_g141_ibhm55e9;hst_12328_55_wfc3_ir_g141_ibhm55eg;hst_12328_55_wfc3_ir_g141_ibhm55en;hst_12328_55_wfc3_ir_g141_ibhm55eu;ibhm55040,CANDIDATE only: no detector/pixel or SNR validation
 2010-11-03,HST,WFC3/IR,detection,12328,1,1,0,hst_12328_55_wfc3_ir_total_ibhm55,CANDIDATE only: no detector/pixel or SNR validation
 2011-06-05,HST,ACS,,12328,4,4,0,hst_12328_33_acs_wfc_g800l_jbhm33mk;hst_12328_33_acs_wfc_g800l_jbhm33mr;hst_12328_33_acs_wfc_g800l_jbhm33my;hst_12328_33_acs_wfc_g800l_jbhm33n5,CANDIDATE only: no detector/pixel or SNR validation
-2011-06-05,HST,ACS/WFC,F814W,12328,2,2,0,hst_12328_33_acs_wfc_f814w_jbhm33;jbhm33010,CANDIDATE only: no detector/pixel or SNR validation
+2011-06-05,HST,ACS/WFC,F814W,12328,1,1,0,hst_12328_33_acs_wfc_f814w_jbhm33,CANDIDATE only: no detector/pixel or SNR validation
 2011-06-05,HST,ACS/WFC,G800L,12328,1,1,0,jbhm33020,CANDIDATE only: no detector/pixel or SNR validation
 2011-06-05,HST,ACS/WFC,detection,12328,1,1,0,hst_12328_33_acs_wfc_total_jbhm33,CANDIDATE only: no detector/pixel or SNR validation
 2011-06-12,HST,ACS,,12328,4,4,0,hst_12328_41_acs_wfc_g800l_jbhm41tv;hst_12328_41_acs_wfc_g800l_jbhm41u2;hst_12328_41_acs_wfc_g800l_jbhm41u9;hst_12328_41_acs_wfc_g800l_jbhm41ug,CANDIDATE only: no detector/pixel or SNR validation
