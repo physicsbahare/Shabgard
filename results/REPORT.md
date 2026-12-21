@@ -1,16 +1,16 @@
 # Shabgard: MAST observation census
 
-MAST query: 2026-12-21T14:58:18+00:00 (UTC), radius 4.0 arcmin
+MAST query: 2026-12-21T22:33:05+00:00 (UTC), radius 4.0 arcmin
 Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_published_Salmasi_et_al_2026_paper_section_2_2**)
 
 > **Important:** These are archive-level footprint candidates, NOT verified
 > target detections or independent high-precision astrometric epochs.
 > The single-image detector WCS, gaps, SNR and target centroid remain to be checked.
 
-- Total raw nearby archive observation records: **7421**
-- JWST/HST/HLA observation records: **5227**
-- Explicit archive-footprint candidate records: **141**
-- Explicit archive footprint hits: **141**
+- Total raw nearby archive observation records: **7420**
+- JWST/HST/HLA observation records: **5226**
+- Explicit archive-footprint candidate records: **139**
+- Explicit archive footprint hits: **139**
 - Date × mission × instrument × filter × program groups: **91**
 - Science FITS products indexed: **0**
 - Product metadata retrieval: **deferred** (slow; run separately)
@@ -18,7 +18,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 ## Mission/instrument breakdown
 
 - HST / ACS: 12 candidate observation records
-- HST / ACS/WFC: 32 candidate observation records
+- HST / ACS/WFC: 30 candidate observation records
 - HST / STIS/CCD: 10 candidate observation records
 - HST / WFC3/IR: 23 candidate observation records
 - HST / WFC3/UVIS: 8 candidate observation records
@@ -42,7 +42,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 | 2003-10-23 | HST | ACS/WFC | F814W |  | 1 |
 | 2004-04-15 | HST | ACS/WFC | F814W | 9822 | 2 |
 | 2004-04-15 | HST | ACS/WFC | detection | 9822 | 1 |
-| 2004-04-19 | HST | ACS/WFC | F814W | 9822 | 2 |
+| 2004-04-19 | HST | ACS/WFC | F814W | 9822 | 1 |
 | 2004-04-19 | HST | ACS/WFC | detection | 9822 | 1 |
 | 2004-05-09 | HST | WFPC2/PC | F300W | 9822 | 5 |
 | 2004-05-09 | HST | WFPC2/PC | detection | 9822 | 1 |
@@ -107,7 +107,7 @@ Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_publish
 | 2025-04-18 | JWST | MIRI/IMAGE | F2100W | 5893 | 1 |
 | 2025-04-19 | JWST | NIRSPEC/IMAGE | F140X;MIRROR | 5974 | 1 |
 | 2025-11-06 | HST | ACS/WFC | F435W | 17802 | 1 |
-| 2025-11-06 | HST | ACS/WFC | F606W | 17802 | 2 |
+| 2025-11-06 | HST | ACS/WFC | F606W | 17802 | 1 |
 | 2025-11-06 | HST | ACS/WFC | detection | 17802 | 1 |
 | 2025-12-29 | JWST | MIRI/IMAGE | F1280W | 7814 | 1 |
 | 2025-12-29 | JWST | MIRI/IMAGE | F1500W | 7814 | 1 |

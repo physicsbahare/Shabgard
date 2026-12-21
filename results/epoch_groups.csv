@@ -6,7 +6,7 @@ date_utc,mission,instrument,filter,proposal,observation_records,archive_footprin
 2003-10-23,HST,ACS/WFC,F814W,,1,1,0,hst_skycell-p1359x02y12_acs_wfc_f814w_all,CANDIDATE only: no detector/pixel or SNR validation
 2004-04-15,HST,ACS/WFC,F814W,9822,2,2,0,hst_9822_3d_acs_wfc_f814w_j8pu3d;j8pu3d010,CANDIDATE only: no detector/pixel or SNR validation
 2004-04-15,HST,ACS/WFC,detection,9822,1,1,0,hst_9822_3d_acs_wfc_total_j8pu3d,CANDIDATE only: no detector/pixel or SNR validation
-2004-04-19,HST,ACS/WFC,F814W,9822,2,2,0,hst_9822_3i_acs_wfc_f814w_j8pu3i;j8pu3i010,CANDIDATE only: no detector/pixel or SNR validation
+2004-04-19,HST,ACS/WFC,F814W,9822,1,1,0,hst_9822_3i_acs_wfc_f814w_j8pu3i,CANDIDATE only: no detector/pixel or SNR validation
 2004-04-19,HST,ACS/WFC,detection,9822,1,1,0,hst_9822_3i_acs_wfc_total_j8pu3i,CANDIDATE only: no detector/pixel or SNR validation
 2004-05-09,HST,WFPC2/PC,F300W,9822,5,5,0,hst_9822_5e_wfpc2_pc_f300w_u8pu5e;u8pu5e01m;u8pu5e02m;u8pu5e03m;u8pu5e04m,CANDIDATE only: no detector/pixel or SNR validation
 2004-05-09,HST,WFPC2/PC,detection,9822,1,1,0,hst_9822_5e_wfpc2_pc_total_u8pu5e,CANDIDATE only: no detector/pixel or SNR validation
@@ -71,7 +71,7 @@ date_utc,mission,instrument,filter,proposal,observation_records,archive_footprin
 2025-04-18,JWST,MIRI/IMAGE,F2100W,5893,1,1,0,jw05893-o010_t010_miri_f2100w,CANDIDATE only: no detector/pixel or SNR validation
 2025-04-19,JWST,NIRSPEC/IMAGE,F140X;MIRROR,5974,1,1,0,jw05974001001_03101_00001_nrs1,CANDIDATE only: no detector/pixel or SNR validation
 2025-11-06,HST,ACS/WFC,F435W,17802,1,1,0,hst_17802_cx_acs_wfc_f435w_jffucx,CANDIDATE only: no detector/pixel or SNR validation
-2025-11-06,HST,ACS/WFC,F606W,17802,2,2,0,hst_17802_cx_acs_wfc_f606w_jffucx;jffucx010,CANDIDATE only: no detector/pixel or SNR validation
+2025-11-06,HST,ACS/WFC,F606W,17802,1,1,0,hst_17802_cx_acs_wfc_f606w_jffucx,CANDIDATE only: no detector/pixel or SNR validation
 2025-11-06,HST,ACS/WFC,detection,17802,1,1,0,hst_17802_cx_acs_wfc_total_jffucx,CANDIDATE only: no detector/pixel or SNR validation
 2025-12-29,JWST,MIRI/IMAGE,F1280W,7814,1,1,0,jw07814-o004_t004_miri_f1280w,CANDIDATE only: no detector/pixel or SNR validation
 2025-12-29,JWST,MIRI/IMAGE,F1500W,7814,1,1,0,jw07814-o004_t004_miri_f1500w,CANDIDATE only: no detector/pixel or SNR validation
