@@ -1,6 +1,6 @@
 # Shabgard: MAST observation census
 
-MAST query: 2026-12-22T03:52:06+00:00 (UTC), radius 4.0 arcmin
+MAST query: 2026-12-22T11:26:33+00:00 (UTC), radius 4.0 arcmin
 Coordinates: RA 150.06343410 deg, Dec 2.35522160 deg (**verified_against_published_Salmasi_et_al_2026_paper_section_2_2**)
 
 > **Important:** These are archive-level footprint candidates, NOT verified
