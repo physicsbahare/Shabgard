@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-23T14:55:36.228529+00:00",
-  "total_products_sampled": 115,
+  "updated_utc": "2026-12-23T20:40:32.678536+00:00",
+  "total_products_sampled": 117,
   "sampled_this_run": 2,
   "pixel_status_counts": {
-    "finite_mosaic_sci_pixels": 113,
+    "finite_mosaic_sci_pixels": 115,
     "no_finite_sci_pixels": 2
   },
   "note": "Finite SCI mosaic pixels do not prove detector exposure coverage or a target detection; WHT/DQ checks where available. No SNR/centroid claim."
