@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-12-24T01:24:29.245949+00:00",
-  "audited_mosaic_products": 2592,
+  "updated_utc": "2026-12-24T08:48:06.478283+00:00",
+  "audited_mosaic_products": 2610,
   "checked_this_run": 18,
   "available_mosaic_products": 5327,
   "status_counts": {
     "inside_mosaic_image_wcs": 117,
-    "outside_mosaic_image_wcs_for_proxy": 2475
+    "outside_mosaic_image_wcs_for_proxy": 2493
   },
   "source_detections_confirmed": false,
   "caveat": "Mosaic WCS screening is not source detection, detector-cal gWCS, nor an independent parallax epoch. Approximate PM reference epoch 2023.99."
