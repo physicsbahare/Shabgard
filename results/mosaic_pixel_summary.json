@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2027-01-01T03:47:29.431199+00:00",
+  "updated_utc": "2027-01-01T12:41:02.965496+00:00",
   "total_products_sampled": 141,
-  "sampled_this_run": 6,
+  "sampled_this_run": 0,
   "pixel_status_counts": {
     "finite_mosaic_sci_pixels": 128,
     "no_finite_sci_pixels": 13
