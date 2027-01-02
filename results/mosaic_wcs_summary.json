@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2027-01-02T09:02:32.045212+00:00",
-  "audited_mosaic_products": 3186,
+  "updated_utc": "2027-01-02T16:17:08.730616+00:00",
+  "audited_mosaic_products": 3204,
   "checked_this_run": 18,
   "available_mosaic_products": 5327,
   "status_counts": {
     "inside_mosaic_image_wcs": 141,
-    "outside_mosaic_image_wcs_for_proxy": 3044,
+    "outside_mosaic_image_wcs_for_proxy": 3062,
     "remote_error_or_timeout": 1
   },
   "source_detections_confirmed": false,
